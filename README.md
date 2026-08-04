@@ -1,15 +1,15 @@
 # 📊 Dashboard Power BI - Superstore
 
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![DAX](https://img.shields.io/badge/DAX-1E88E5?style=for-the-badge)
-![Power Query](https://img.shields.io/badge/Power_Query-217346?style=for-the-badge)
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![DAX](https://img.shields.io/badge/DAX-FFB900?style=for-the-badge)
+![Power Query](https://img.shields.io/badge/Power%20Query-217346?style=for-the-badge)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
 
 ![Status](https://img.shields.io/badge/Status-Concluído-success?style=for-the-badge) | ![Licença](https://img.shields.io/badge/Licença-MIT-blue?style=for-the-badge)
 
-![Dashboard Executivo](Imagens/pagina-1.jpeg)
+![Dashboard Executivo](Imagens/dashboard.gif)
 
 Dashboard interativo desenvolvido no **Power BI** para análise de vendas, lucro e desempenho comercial utilizando o conjunto de dados **Sample Superstore**.
 
