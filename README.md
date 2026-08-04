@@ -7,9 +7,9 @@
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
 
-Status: ![Status](https://img.shields.io/badge/Status-Concluído-success?style=for-the-badge) | Licença: ![Licença](https://img.shields.io/badge/Licença-MIT-blue?style=for-the-badge)
+![Status](https://img.shields.io/badge/Status-Concluído-success?style=for-the-badge) | ![Licença](https://img.shields.io/badge/Licença-MIT-blue?style=for-the-badge)
 
-![Dashboard Executivo](Imagens/pagina-1.png)
+![Dashboard Executivo](Imagens/pagina-1.jpeg)
 
 Dashboard interativo desenvolvido no **Power BI** para análise de vendas, lucro e desempenho comercial utilizando o conjunto de dados **Sample Superstore**.
 
@@ -58,7 +58,7 @@ Desenvolver um dashboard executivo capaz de fornecer uma visão completa do dese
 
 # 📊 Página 1 — Visão Executiva
 
-![Visão Executiva](Imagens/pagina-1.png)
+![Visão Executiva](Imagens/pagina-1.jpeg)
 
 A primeira página apresenta uma visão estratégica do desempenho da empresa por meio de indicadores executivos e análises gerenciais.
 
@@ -74,7 +74,7 @@ A primeira página apresenta uma visão estratégica do desempenho da empresa po
 
 # 📈 Página 2 — Análise Comercial
 
-![Análise Comercial](Imagens/pagina-2.png)
+![Análise Comercial](Imagens/pagina-2.jpeg)
 
 A segunda página aprofunda a análise comercial, permitindo identificar produtos mais vendidos, segmentos mais rentáveis e oportunidades de melhoria.
 
@@ -100,10 +100,10 @@ Dashboard_PowerBI_Superstore/
 │   └── Sample Superstore.csv
 │
 ├── Imagens/
-│   ├── dashboard-executivo.png
-│   ├── dashboard-comercial.png
 │   ├── layout-figma-pagina1.png
-│   └── layout-figma-pagina2.png
+│   ├── layout-figma-pagina2.png
+│   ├── pagina-1.jpeg
+│   └── pagina-2.jpeg
 │
 ├── README.md
 ├── LICENSE
